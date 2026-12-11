@@ -1,0 +1,9 @@
+PROYEK APK SEBLAK BY MOENN
+
+1. Ekstrak ZIP ini di komputer.
+2. Buka repository GitHub SeblakByMoenn-Android pada tab Code.
+3. Upload ISI folder ini (bukan folder luarnya dan bukan file ZIP) ke root repository.
+4. Jika diminta, pilih Replace untuk file yang namanya sama.
+5. Pastikan settings.gradle, build.gradle, folder app, dan folder .github terlihat di halaman utama repository.
+6. Buka Actions > Build Android APK > Run workflow.
+7. Setelah selesai hijau, unduh artifact SeblakByMoenn-APK. Di dalam ZIP artifact ada app-debug.apk.
